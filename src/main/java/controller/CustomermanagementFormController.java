@@ -5,15 +5,11 @@ import javafx.collections.FXCollections;
 import javafx.collections.ObservableList;
 import javafx.event.ActionEvent;
 import javafx.fxml.FXML;
-import javafx.fxml.FXMLLoader;
-import javafx.scene.Scene;
 import javafx.scene.control.TableColumn;
 import javafx.scene.control.TableView;
 import javafx.scene.control.cell.PropertyValueFactory;
-import javafx.stage.Stage;
 import model.CustomerInfo;
 
-import java.io.IOException;
 import java.sql.*;
 
 public class CustomermanagementFormController {
@@ -177,53 +173,11 @@ public class CustomermanagementFormController {
     }
     @FXML
     void btndeleteOnAction(ActionEvent event) {
-         String id =txtCustId.getText();
-
-         String SQL= "DELETE FROM customer WHERE CustID = ? ";
-
-        try {
-            Connection connection = DriverManager.getConnection("jdbc:mysql://localhost:3306/thogakade","root","1234");
-            PreparedStatement preparedStatement = connection.prepareStatement(SQL);
-            preparedStatement.setString(1,id);
-            int affectedRows = preparedStatement.executeUpdate();
-
-            if(affectedRows > 0) {
-                System.out.println("customer deleted successfully");
-                txtCustId.clear();
-                txtCustTitle.clear();
-                txtCustName.clear();
-                txtDOB.clear();
-                txtSalary.clear();
-                txtCustAddress.clear();
-                txtCity.clear();
-                txtProvince.clear();
-                txtPostalCode.clear();
-                txtCustPassword.clear();
-
-            }else{
-                System.out.println("Delete failed.customer ID not found");
-
-
-
-            }
-
-
-        } catch (SQLException e) {
-            throw new RuntimeException(e);
-        }
-
 
     }
 
     @FXML
     void btnviewcustomerOnAction(ActionEvent event) {
-        Stage stage = new Stage();
-        try {
-            stage.setScene(new Scene(FXMLLoader.load(getClass().getResource("/view/customer_management.fxml"))));
-        } catch (IOException e) {
-            throw new RuntimeException(e);
-        }
-        stage.show();
     }
 
 }
