@@ -15,14 +15,14 @@
           <TableColumn fx:id="colCustID" prefWidth="61.599971771240234" text="CustID" />
           <TableColumn fx:id="colCustTitle" prefWidth="101.60000610351562" text="CustTitle" />
             <TableColumn fx:id="colCustName" prefWidth="86.39997863769531" text=" CustName  " />
-            <TableColumn fx:id="colDOB" prefWidth="64.800048828125" text=" DOB   " />
-            <TableColumn fx:id="colSalary" prefWidth="72.0" text="Salary" />
-            <TableColumn fx:id="colCustAddress" prefWidth="104.79998779296875" text=" CustAddress    " />
-            <TableColumn fx:id="colCity" prefWidth="91.20001220703125" text=" City " />
-            <TableColumn fx:id="colProvince" prefWidth="140.79998779296875" text=" Province  " />
-            <TableColumn fx:id="colPostalCode" prefWidth="100.0" text="PostalCode" />
-            <TableColumn fx:id="colCustPassword" prefWidth="111.19998779296873" text="CustPassword" />
-            <TableColumn fx:id="colCustTitle" prefWidth="101.60000610351562" text="CustTitle" />
+            <TableColumn fx:id="colDOB" prefWidth="97.5999755859375" text=" DOB   " />
+            <TableColumn fx:id="colSalary" prefWidth="104.00006103515625" text="Salary" />
+            <TableColumn fx:id="colCustAddress" prefWidth="117.5999755859375" text=" CustAddress    " />
+            <TableColumn fx:id="colCity" prefWidth="60.0" text=" City " />
+            <TableColumn fx:id="colProvince" prefWidth="99.20001220703125" text=" Province  " />
+            <TableColumn fx:id="colPostalCode" prefWidth="111.20001220703125" text="PostalCode" />
+            <TableColumn fx:id="colCustPassword" prefWidth="100.0" text="CustPassword" />
+
         </columns>
       </TableView>
       <Label layoutX="252.0" layoutY="-10.0" prefHeight="70.0" prefWidth="613.0" text="Customer Management" textFill="#cf2815">
@@ -107,7 +107,7 @@
                   <Font name="System Bold" size="18.0" />
                </font>
             </JFXButton>
-            <JFXButton layoutX="761.0" layoutY="235.0" onAction="#btnviewcustomerOnAction" prefHeight="46.0" prefWidth="184.0" styleClass="Dbutton" stylesheets="@../css/style.css" text="VIEW CUSTOMER" textFill="WHITE">
+            <JFXButton layoutX="761.0" layoutY="235.0" onAction="#btnviewcustomerOnAction" prefHeight="46.0" prefWidth="184.0" styleClass="Dbutton" stylesheets="@../css/style.css" text="View Item" textFill="WHITE">
                <font>
                   <Font name="System Bold Italic" size="18.0" />
                </font>
